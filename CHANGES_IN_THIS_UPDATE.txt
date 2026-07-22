@@ -1,0 +1,6 @@
+Version 1.0.10 - AI Smart Scan Update
+
+* Naya Feature: AI Scan ab aapke bills par se Supplier Name, Invoice Number aur Date bhi padh lega.
+* Naya Feature: Ye details Purchase entry form mein automatically bhar jayegi.
+* Improvement: Agar bill par sirf total amount diya hai, toh AI automatically Total ko Quantity se divide karke Rate nikal lega.
+* Improvement: Scanner products ko system wale names ke sath aur bhi zyada accurately match karega.

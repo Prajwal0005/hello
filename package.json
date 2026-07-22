@@ -1,0 +1,78 @@
+{
+  "name": "billswift-pos",
+  "productName": "billswift-pos",
+  "version": "1.0.52",
+  "description": "Offline-first desktop billing POS for GSM Super Market",
+  "main": "main.js",
+  "author": "BillSwift",
+  "license": "ISC",
+  "scripts": {
+    "start": "electron .",
+    "pack": "electron-builder --dir",
+    "build": "electron-builder",
+    "build:win": "electron-builder --win nsis",
+    "qa:smoke": "node scripts/qa-smoke.js",
+    "qa:smoke:report": "node scripts/qa-smoke-report.js",
+    "release:patch": "npm version patch --no-git-tag-version && npm run build:win",
+    "release:minor": "npm version minor --no-git-tag-version && npm run build:win",
+    "release:major": "npm version major --no-git-tag-version && npm run build:win"
+  },
+  "build": {
+    "appId": "com.gsmsupermarket.pos",
+    "productName": "GSM Super Market",
+    "asar": true,
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "database.js",
+      "index.html",
+      "logo.js",
+      "package.json",
+      "node_modules/**/*",
+      "build/**/*",
+      "!dist/**/*",
+      "!billing.db",
+      "!backups/**/*",
+      "!invoice.pdf",
+      "!supermarket.db",
+      "!insert.js",
+      "!fix_db.js",
+      "!check_login_diag.js",
+      "!*.log"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": true,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "GSM Super Market"
+    }
+  },
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^26.8.1"
+  },
+  "dependencies": {
+    "bwip-js": "^4.8.0",
+    "electron-updater": "^6.8.9",
+    "qrcode": "^1.5.4",
+    "sqlite3": "^5.1.6",
+    "xlsx": "^0.18.5"
+  }
+}

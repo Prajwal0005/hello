@@ -1,0 +1,1 @@
+SELECT p.*, COALESCE(c.name, '') AS category_name FROM products p LEFT JOIN categories c ON c.id = p.category_id WHERE COALESCE(p.is_archived, 0) = 0 ORDER BY COALESCE(p.is_archived, 0) ASC, p.name COLLATE NOCASE ASC LIMIT 5;

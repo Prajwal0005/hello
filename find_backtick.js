@@ -1,0 +1,1 @@
+const fs = require('fs'); const lines = fs.readFileSync('temp_script_2.js', 'utf8').split('\n'); let inString = false; for(let i=0; i<=9183; i++) { let line = lines[i]; for(let j=0; j<line.length; j++) { if (line[j] === '\' && line[j-1] !== '\\') inString = !inString; } if (i > 9175) console.log(i + ': ' + inString + ' - ' + line); }

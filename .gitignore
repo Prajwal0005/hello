@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Database files (user data - never commit!)
+*.db
+*.sqlite
+billing.db
+supermarket.db
+gsm.db
+database.sqlite
+
+# Backups
+backups/
+
+# Log files
+*.log
+
+# Generated PDFs
+invoice.pdf
+*.pdf
+
+# Temp/debug/patch scripts (not part of core app)
+check_*.js
+test_*.js
+patch*.js
+fix_*.js
+regex_patch*.js
+divCount*.js
+temp*.js
+replace*.js
+refactor_*.js
+generate_logo.js
+getrealpin.js
+keygen.js
+insert.js
+reset_*.js
+create_icon.js
+logo.js
+
+# Large generated JS
+temp_update_extract/
+app_extract/
+patch_files/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,167 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BillSwift POS - Quick Start</title>
+  <style>
+    :root {
+      --ink: #1b1f24;
+      --muted: #4b5563;
+      --accent: #1f6f55;
+      --border: #e5e7eb;
+      --bg: #f9fafb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Segoe UI", Arial, sans-serif;
+      line-height: 1.35;
+    }
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 16px auto;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px 32px 36px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    }
+    .title {
+      font-size: 22px;
+      font-weight: 700;
+      margin: 0 0 6px;
+    }
+    .subtitle {
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+    .section {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-bottom: 12px;
+    }
+    .section h3 {
+      margin: 0 0 8px;
+      font-size: 15px;
+      color: var(--accent);
+    }
+    .section ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+    .section li { margin-bottom: 4px; }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .pill {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #e7f3ee;
+      color: #1a6b52;
+      font-size: 12px;
+      font-weight: 600;
+      margin-left: 6px;
+    }
+    .footer {
+      margin-top: 14px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media print {
+      body { background: #fff; }
+      .page { margin: 0; border: none; border-radius: 0; box-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="title">BillSwift POS - Quick Start Guide</div>
+    <div class="subtitle">Setup + daily usage in 1 page</div>
+
+    <div class="section">
+      <h3>1. Install</h3>
+      <ul>
+        <li>Run <strong>BillSwift POS Setup &lt;version&gt;.exe</strong></li>
+        <li>Finish installation and open from desktop shortcut</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h3>2. First-Time Setup <span class="pill">Required</span></h3>
+      <ul>
+        <li>On Sign In screen, use <strong>First Time Setup</strong></li>
+        <li>Create Admin username + password</li>
+        <li>Login using the new credentials</li>
+      </ul>
+    </div>
+
+    <div class="grid">
+      <div class="section">
+        <h3>3. Basic Configuration</h3>
+        <ul>
+          <li>Set Admin PIN (Admin section)</li>
+          <li>Add products or import CSV</li>
+          <li>Set printer/scanner in Admin &gt; Hardware Settings</li>
+        </ul>
+      </div>
+      <div class="section">
+        <h3>4. Billing (Daily)</h3>
+        <ul>
+          <li>Scan barcode to add items</li>
+          <li>Apply discount if needed</li>
+          <li>Enter cash, check change</li>
+          <li>Complete Sale and Print</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="section">
+        <h3>5. Reports</h3>
+        <ul>
+          <li>Open Reports for sales history</li>
+          <li>Refunds/returns available in reports</li>
+        </ul>
+      </div>
+      <div class="section">
+        <h3>6. Backup</h3>
+        <ul>
+          <li>Admin &gt; Create Backup Now (daily)</li>
+          <li>Restore only with Admin PIN</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section">
+      <h3>Daily Closing Checklist</h3>
+      <ul>
+        <li>Finish pending bills</li>
+        <li>Check reports</li>
+        <li>Create backup</li>
+        <li>Close the app</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h3>Quick Troubleshooting</h3>
+      <ul>
+        <li>Login issue: create first user (First Time Setup)</li>
+        <li>Scanner not working: test in Notepad, enable Enter suffix</li>
+        <li>Print issue: try Thermal or A4 mode</li>
+      </ul>
+    </div>
+
+    <div class="footer">
+      Tip: You can print this page to PDF using the browser Print dialog.
+    </div>
+  </div>
+</body>
+</html>

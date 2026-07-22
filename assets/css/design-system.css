@@ -1,0 +1,601 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+body {
+  --ds-primary: var(--primary, #1F4E79);
+  --ds-primary-hover: var(--primary-2, #2B6CB0);
+  
+  --ds-bg: #F7F9FC;
+  --ds-card: #FFFFFF;
+  --ds-border: #E2E8F0;
+  --ds-success: #22C55E;
+  --ds-warning: #F59E0B;
+  --ds-danger: #EF4444;
+  --ds-text: #1E293B;
+  --ds-muted: #64748B;
+  
+  --ds-radius: 8px;
+  --ds-radius-lg: 12px;
+  --ds-radius-full: 999px;
+  
+  --ds-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --ds-shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --ds-shadow-soft: 0 2px 10px rgba(0, 0, 0, 0.05);
+  
+  --ds-font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --ds-transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ========================================================
+   GLOBAL RESETS & TYPOGRAPHY
+======================================================== */
+body, html {
+    font-family: var(--ds-font-family) !important;
+    color: var(--ds-text) !important;
+    background-color: var(--ds-bg) !important;
+    font-size: 14px !important;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--ds-font-family) !important;
+    color: var(--ds-text) !important;
+    font-weight: 600 !important;
+}
+
+.ds-page-title, h2, h1 {
+    font-size: 28px !important;
+    margin-bottom: 20px !important;
+}
+
+.ds-section-title, h3 {
+    font-size: 18px !important;
+    margin-bottom: 15px !important;
+}
+
+/* ========================================================
+   SIDEBAR (NAVY BLUE)
+======================================================== */
+.sidebar, #sidebar {
+    background-color: var(--ds-primary) !important;
+    color: #fff !important;
+    border-right: none !important;
+    box-shadow: var(--ds-shadow) !important;
+}
+
+.sidebar .logo, .sidebar-header {
+    background: transparent !important;
+    border-bottom: 1px solid rgba(255,255,255,0.1) !important;
+}
+
+.sidebar a, .sidebar button, .erp-side-btn {
+    color: rgba(255, 255, 255, 0.7) !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    margin: 4px 10px !important;
+    padding: 12px 16px !important;
+    border-radius: var(--ds-radius) !important;
+    display: flex !important;
+    align-items: center !important;
+    transition: all 0.2s ease !important;
+    font-weight: 500 !important;
+}
+
+.sidebar a:hover, .sidebar button:hover, .erp-side-btn:hover {
+    background: rgba(255, 255, 255, 0.1) !important;
+    color: #fff !important;
+}
+
+.sidebar a.active, .sidebar button.active, .erp-side-btn.active,
+.sidebar a.is-active, .sidebar button.is-active, .erp-side-btn.is-active {
+    background: #ffffff !important;
+    color: var(--ds-primary) !important;
+    border-left: 4px solid var(--ds-primary-hover) !important;
+    border-radius: 0 var(--ds-radius) var(--ds-radius) 0 !important;
+    margin-left: 0 !important;
+    padding-left: 22px !important;
+}
+
+
+/* ========================================================
+   HEADER & NAVBAR
+======================================================== */
+.top-nav, .header, header, .navbar {
+    background: #fff !important;
+    border-bottom: 1px solid var(--ds-border) !important;
+    box-shadow: var(--ds-shadow-sm) !important;
+    height: 60px !important;
+    display: flex !important;
+    align-items: center !important;
+    padding: 0 24px !important;
+}
+
+/* ========================================================
+   CARDS & PANELS
+======================================================== */
+.card, .panel, .dashboard-card, .erp-card, .stat-card {
+    background: var(--ds-card) !important;
+    border: 1px solid var(--ds-border) !important;
+    border-radius: var(--ds-radius) !important;
+    box-shadow: var(--ds-shadow-sm) !important;
+    padding: 20px !important;
+    margin-bottom: 20px !important;
+    transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+.card:hover, .stat-card:hover {
+    box-shadow: var(--ds-shadow) !important;
+    transform: translateY(-2px) !important;
+}
+
+.bg-blue, .bg-green, .bg-red, .bg-yellow, .bg-purple, .bg-indigo, .bg-teal {
+    background: var(--ds-card) !important;
+    color: var(--ds-text) !important;
+}
+.bg-blue i, .bg-green i, .bg-red i, .bg-yellow i {
+    color: var(--ds-primary) !important;
+}
+
+/* ========================================================
+   TABLES
+======================================================== */
+table, .erp-table {
+    width: 100% !important;
+    border-collapse: separate !important;
+    border-spacing: 0 !important;
+    background: #fff !important;
+    border-radius: var(--ds-radius) !important;
+    border: 1px solid var(--ds-border) !important;
+    overflow: hidden !important;
+    font-size: 16px !important;
+}
+
+th {
+    background-color: var(--ds-bg) !important;
+    color: var(--ds-text-light) !important;
+    font-weight: 600 !important;
+    text-transform: uppercase !important;
+    font-size: 12px !important;
+    letter-spacing: 0.5px !important;
+    padding: 16px !important;
+    border-bottom: 1px solid var(--ds-border) !important;
+}
+
+td {
+    padding: 16px !important;
+    border-bottom: 1px solid var(--ds-border) !important;
+    color: var(--ds-text) !important;
+    vertical-align: middle !important;
+}
+
+tr:last-child td {
+    border-bottom: none !important;
+}
+
+tr:hover td {
+    background-color: #F8FAFC !important;
+}
+
+.badge, .status-badge {
+    padding: 4px 10px !important;
+    border-radius: 12px !important;
+    font-size: 12px !important;
+    font-weight: 500 !important;
+}
+
+/* ========================================================
+   FORMS & INPUTS (FLOATING LABELS)
+======================================================== */
+.form-group, .input-group {
+    position: relative !important;
+    margin-bottom: 20px !important;
+}
+
+input[type="text"], input[type="number"], input[type="password"], input[type="date"], select, textarea, .form-control {
+    width: 100% !important;
+    height: 48px !important;
+    padding: 16px 12px 8px 12px !important;
+    font-size: 14px !important;
+    font-family: var(--ds-font-family) !important;
+    border: 1px solid var(--ds-border) !important;
+    border-radius: var(--ds-radius-sm) !important;
+    background: #fff !important;
+    color: var(--ds-text) !important;
+    box-sizing: border-box !important;
+    transition: border-color 0.2s, box-shadow 0.2s !important;
+}
+
+textarea {
+    height: auto !important;
+    padding-top: 16px !important;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none !important;
+    border-color: var(--ds-primary) !important;
+    box-shadow: 0 0 0 3px rgba(31, 78, 121, 0.1) !important;
+}
+
+.ds-floating-label {
+    position: absolute !important;
+    left: 12px !important;
+    top: 16px !important;
+    font-size: 14px !important;
+    color: var(--ds-text-light) !important;
+    transition: all 0.2s ease !important;
+    pointer-events: none !important;
+    background: transparent !important;
+}
+
+input:focus + .ds-floating-label, 
+input:not(:placeholder-shown) + .ds-floating-label,
+select:focus + .ds-floating-label,
+select:not([value=""]) + .ds-floating-label {
+    top: 6px !important;
+    font-size: 11px !important;
+    color: var(--ds-primary) !important;
+}
+
+/* ========================================================
+   GLOBAL BUTTON SYSTEM
+======================================================== */
+button:not(.ds-tab):not(.sidebar-btn):not(.erp-side-btn), .btn-sys {
+    border-radius: 8px !important;
+    font-family: var(--ds-font-family) !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    padding: 10px 18px !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 6px !important;
+    box-sizing: border-box !important;
+}
+
+button:disabled, .btn-sys:disabled {
+    background: #e2e8f0 !important;
+    color: #94a3b8 !important;
+    border: none !important;
+    box-shadow: none !important;
+    cursor: not-allowed !important;
+    transform: none !important;
+}
+
+/* -- Primary Buttons -- */
+.btn-sys-primary {
+    background: var(--ds-primary) !important;
+    color: #ffffff !important;
+    border: none !important;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1) !important;
+}
+.btn-sys-primary:hover:not(:disabled) {
+    background: var(--ds-primary-hover) !important;
+    transform: translateY(-1px) !important;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.15) !important;
+}
+.btn-sys-primary:active:not(:disabled) {
+    transform: translateY(1px) !important;
+    opacity: 0.9 !important;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.1) !important;
+}
+
+/* -- Secondary Buttons -- */
+.btn-sys-secondary {
+    background: #ffffff !important;
+    color: var(--ds-primary) !important;
+    border: 1px solid var(--ds-primary) !important;
+}
+.btn-sys-secondary:hover:not(:disabled) {
+    background: #eef2f6 !important;
+    opacity: 0.9 !important;
+}
+.btn-sys-secondary:active:not(:disabled) {
+    background: #e2e8f0 !important;
+}
+
+/* -- Success Buttons -- */
+.btn-sys-success {
+    background: #dcfce7 !important;
+    color: #166534 !important;
+    border: none !important;
+}
+.btn-sys-success:hover:not(:disabled) {
+    background: #bbf7d0 !important;
+}
+.btn-sys-success:active:not(:disabled) {
+    background: #86efac !important;
+}
+
+/* -- Warning Buttons -- */
+.btn-sys-warning {
+    background: #fef3c7 !important;
+    color: #92400e !important;
+    border: none !important;
+}
+.btn-sys-warning:hover:not(:disabled) {
+    background: #fde68a !important;
+}
+.btn-sys-warning:active:not(:disabled) {
+    background: #fcd34d !important;
+}
+
+/* -- Danger Buttons -- */
+.btn-sys-danger {
+    background: #fee2e2 !important;
+    color: #991b1b !important;
+    border: none !important;
+}
+.btn-sys-danger:hover:not(:disabled) {
+    background: #fecaca !important;
+}
+.btn-sys-danger:active:not(:disabled) {
+    background: #fca5a5 !important;
+}
+
+/* -- Icon Buttons -- */
+.btn-sys-icon {
+    background: transparent !important;
+    color: var(--ds-primary) !important;
+    border: none !important;
+    padding: 8px !important;
+    box-shadow: none !important;
+}
+.btn-sys-icon:hover:not(:disabled) {
+    background: #eef2f6 !important;
+}
+.btn-sys-icon:active:not(:disabled) {
+    background: #e2e8f0 !important;
+}
+
+/* -- Small Buttons -- */
+.btn-sys-small {
+    height: 36px !important;
+    padding: 6px 12px !important;
+    font-size: 13px !important;
+}
+
+/* -- Large Action Buttons -- */
+.btn-sys-large {
+    height: 48px !important;
+    padding: 12px 24px !important;
+    font-size: 15px !important;
+    font-weight: 700 !important;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.15) !important;
+}
+.btn-sys-large:hover:not(:disabled) {
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2) !important;
+}
+
+/* ========================================================
+   ACTION DROPDOWN (3-DOT MENU)
+======================================================== */
+.ds-action-menu {
+    position: relative !important;
+    display: inline-block !important;
+}
+
+.ds-action-btn {
+    background: transparent !important;
+    border: none !important;
+    color: var(--ds-text-light) !important;
+    font-size: 20px !important;
+    cursor: pointer !important;
+    padding: 4px 8px !important;
+    border-radius: 4px !important;
+    box-shadow: none !important;
+}
+
+.ds-action-btn:hover {
+    background: var(--ds-bg) !important;
+    color: var(--ds-text) !important;
+}
+
+.ds-dropdown-content {
+    display: none;
+    position: absolute !important;
+    right: 0 !important;
+    background-color: #fff !important;
+    min-width: 160px !important;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05) !important;
+    border: 1px solid var(--ds-border) !important;
+    border-radius: var(--ds-radius) !important;
+    z-index: 1000 !important;
+    overflow: hidden !important;
+}
+
+.ds-dropdown-content.show {
+    display: block !important;
+}
+
+.ds-dropdown-content button {
+    color: var(--ds-text) !important;
+    padding: 10px 16px !important;
+    text-decoration: none !important;
+    display: flex !important;
+    align-items: center !important;
+    width: 100% !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    font-size: 13px !important;
+    justify-content: flex-start !important;
+    border-radius: 0 !important;
+}
+
+.ds-dropdown-content button:hover {
+    background-color: var(--ds-bg) !important;
+}
+
+.ds-dropdown-content button.ds-text-danger {
+    color: var(--ds-danger) !important;
+}
+.ds-dropdown-content button.ds-text-danger:hover {
+    background-color: #fef2f2 !important;
+}
+
+/* ========================================================
+   TABS (FOR ADMIN)
+======================================================== */
+.ds-tabs-container {
+    border-bottom: none !important;
+    margin-bottom: 20px !important;
+    display: flex !important;
+    gap: 8px !important;
+}
+
+/* ========================================================
+   GLOBAL ACTIVE STATE DESIGN SYSTEM
+   Standardizes all selectable UI elements (tabs, filters, payment modes, options)
+======================================================== */
+
+/* Base Inactive State (Default Application Theme) */
+.sys-selectable,
+.ds-tab, 
+.pos-cart-tab, 
+.lang-tab, 
+.erp-tab-btn, 
+.pay-pill,
+.pay-pill-btn,
+.segmented-btn,
+.filter-btn,
+.toggle-btn,
+.radio-btn,
+.selectable-card,
+button[id^="tabCustomer"], 
+button[id^="tabSupplier"], 
+button[id^="tabSaved"], 
+button[onclick^="switchKhataTab"],
+button[onclick^="switchSavedBillsTab"] {
+    background: var(--ds-primary, var(--primary)) !important;
+    color: #ffffff !important;
+    border: 2px solid transparent !important;
+    font-weight: 500 !important;
+    border-radius: 8px !important;
+    padding: 10px 16px !important;
+    cursor: pointer !important;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease !important;
+    box-shadow: none !important;
+    font-size: 14px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+/* Ensure SVG icons inherit color properly */
+.sys-selectable svg,
+.ds-tab svg, 
+.pos-cart-tab svg, 
+.lang-tab svg, 
+.erp-tab-btn svg, 
+.pay-pill svg,
+.pay-pill-btn svg,
+.segmented-btn svg,
+.filter-btn svg,
+.toggle-btn svg,
+.radio-btn svg,
+.selectable-card svg {
+    transition: fill 0.2s ease, stroke 0.2s ease !important;
+}
+
+/* Hover State (Slightly Darker) */
+.sys-selectable:hover:not(.active):not(.is-active):not(.selected):not(.active-state),
+.ds-tab:hover:not(.active):not(.is-active):not(.selected):not(.active-state), 
+.pos-cart-tab:hover:not(.active):not(.is-active):not(.selected):not(.active-state), 
+.lang-tab:hover:not(.active):not(.is-active):not(.selected):not(.active-state), 
+.erp-tab-btn:hover:not(.active):not(.is-active):not(.selected):not(.active-state), 
+.pay-pill:hover:not(.active):not(.is-active):not(.selected):not(.active-state),
+.pay-pill-btn:hover:not(.active):not(.is-active):not(.selected):not(.active-state),
+.segmented-btn:hover:not(.active):not(.is-active):not(.selected):not(.active-state),
+.filter-btn:hover:not(.active):not(.is-active):not(.selected):not(.active-state),
+.toggle-btn:hover:not(.active):not(.is-active):not(.selected):not(.active-state),
+.radio-btn:hover:not(.active):not(.is-active):not(.selected):not(.active-state),
+.selectable-card:hover:not(.active):not(.is-active):not(.selected):not(.active-state),
+button[id^="tabCustomer"]:hover:not(.active):not(.is-active):not(.selected):not(.active-state), 
+button[id^="tabSupplier"]:hover:not(.active):not(.is-active):not(.selected):not(.active-state), 
+button[id^="tabSaved"]:hover:not(.active):not(.is-active):not(.selected):not(.active-state), 
+button[onclick^="switchKhataTab"]:hover:not(.active):not(.is-active):not(.selected):not(.active-state),
+button[onclick^="switchSavedBillsTab"]:hover:not(.active):not(.is-active):not(.selected):not(.active-state) {
+    filter: brightness(0.9) !important;
+}
+
+/* Active / Selected State (White Background, Theme Text/Border, Soft Shadow) */
+.is-active, 
+.selected, 
+.active-state,
+.sys-selectable.active,
+.ds-tab.active, 
+.pos-cart-tab.active, 
+.lang-tab.active, 
+.erp-tab-btn.active, 
+.pay-pill.active,
+.pay-pill-btn.active,
+.segmented-btn.active,
+.filter-btn.active,
+.toggle-btn.active,
+.radio-btn.active,
+.selectable-card.active,
+button[id^="tabCustomer"].active, 
+button[id^="tabSupplier"].active, 
+button[id^="tabSaved"].active, 
+button[onclick^="switchKhataTab"].active,
+button[onclick^="switchSavedBillsTab"].active {
+    background: #ffffff !important;
+    color: var(--ds-primary, var(--primary)) !important;
+    border: 2px solid var(--ds-primary, var(--primary)) !important;
+    font-weight: 600 !important;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05) !important;
+    filter: brightness(1) !important;
+}
+
+.ds-tab-content {
+    display: none !important;
+}
+
+.ds-tab-content.active {
+    display: block !important;
+}
+
+/* ========================================================
+   REPORTS TOOLBAR
+======================================================== */
+.ds-toolbar {
+    background: var(--ds-card) !important;
+    border: 1px solid var(--ds-border) !important;
+    border-radius: var(--ds-radius) !important;
+    padding: 16px !important;
+    margin-bottom: 20px !important;
+    display: flex !important;
+    align-items: center !important;
+    flex-wrap: wrap !important;
+    gap: 16px !important;
+}
+
+.ds-toolbar .form-group {
+    margin-bottom: 0 !important;
+}
+
+/* ========================================================
+   LOGIN PAGE
+======================================================== */
+.login-container, #login-screen {
+    background: var(--ds-bg) !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-height: 100vh !important;
+}
+
+.login-card {
+    background: var(--ds-card) !important;
+    width: 400px !important;
+    max-width: 90% !important;
+    padding: 40px !important;
+    border-radius: var(--ds-radius-lg) !important;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1) !important;
+    border: 1px solid var(--ds-border) !important;
+    text-align: center !important;
+}
